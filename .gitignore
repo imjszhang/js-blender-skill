@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+dist/
+smoke-output/
+*.blend1
+*.blend2
+SOURCE_MANIFEST.json

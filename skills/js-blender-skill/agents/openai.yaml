@@ -1,0 +1,4 @@
+interface:
+  display_name: "JS Blender"
+  short_description: "Build, render, review, and deliver Blender projects"
+  default_prompt: "使用 $js-blender-skill 检查当前项目的 Blender 能力，并完成代码创作、真实渲染审片与工程交付。"

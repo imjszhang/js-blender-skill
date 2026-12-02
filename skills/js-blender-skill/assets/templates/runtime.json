@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "skill_version": "0.1.0",
+  "observed_at": null,
+  "execution_host": null,
+  "blender": {"executable": null, "version": null},
+  "mcp": {"implementation": null, "package_version": null, "addon_version": null, "transport": null, "scene_read_verified": false},
+  "render": {"engine": null, "device": null, "smoke_verified": false},
+  "binding_status": "not_inspected"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "iteration": 0,
+  "reviewed_at": null,
+  "source_blend_sha256": null,
+  "evidence_manifest": null,
+  "reviewer": null,
+  "technical_status": "not_checked",
+  "visual_status": "visual_unverified",
+  "evidence_opened": [],
+  "observations": [],
+  "required_changes": [],
+  "acceptance_checks": [],
+  "limitations": [],
+  "decision": "not_reviewed"
+}

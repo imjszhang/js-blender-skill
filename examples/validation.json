@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "skill_version": "0.1.0",
+  "verified_on": "2026-12-02",
+  "scope": "Linux execution host only",
+  "environment": {
+    "os": "Linux x86_64",
+    "host_python": "3.12.16",
+    "blender": "4.3.2",
+    "blender_python": "3.13.5",
+    "render_engine": "CYCLES",
+    "device": "CPU",
+    "samples": 64,
+    "denoising": false
+  },
+  "source_template": "skills/js-blender-skill/assets/templates/studio_scene.py",
+  "source_template_sha256": "94a3cf7bd574b022e0164129fbf1fb2de9776442c10e811921ef5aa6a9823dd9",
+  "source_blend_sha256": "bf1eca06ac0b57bed5cdf66971ce2accf1c40d0a31ef8da08a55b40a71e9147c",
+  "source_blend_unchanged": true,
+  "host_behavior_tests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "blender_regressions": {
+    "schema_version": 1,
+    "kind": "blender-native-regressions",
+    "observed_at": "2026-12-02T06:19:14.818933+00:00",
+    "blender_version": "4.3.2",
+    "passed": true,
+    "case_count": 16,
+    "cases": [
+      "unsaved scene rejected",
+      "unsaved scene refusal writes no evidence",
+      "GUI context rejected",
+      "representative frame selection",
+      "invalid frame input '1,1'",
+      "invalid frame input '49'",
+      "invalid frame input '0'",
+      "invalid frame input '1,'",
+      "invalid frame input 'a'",
+      "invalid frame input ','",
+      "saved fresh scene accepted",
+      "pre-existing memory edits discarded by saved-source reload",
+      "reload preserves source hash and records raw dirty observation",
+      "required camera failure",
+      "strict missing-resource failure",
+      "non-strict missing-resource warning"
+    ],
+    "rendering_performed": false
+  },
+  "scene_counts": {
+    "objects": 55,
+    "by_type": {
+      "EMPTY": 2,
+      "LIGHT": 3,
+      "CAMERA": 1,
+      "MESH": 49
+    },
+    "materials_in_file": 8
+  },
+  "scene_validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "external_resources": []
+  },
+  "images": [
+    {
+      "file": "studio-preview.png",
+      "frame": 1,
+      "sha256": "f796d97ccbcba9f603d29ff0ca3edfd42224067eb30a53b39cf845f51a3d10f9",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "file": "studio-frame-25.png",
+      "frame": 25,
+      "sha256": "ddc12fad9d8adfaaf2f4318958a3265b7504fa995324324105665ad24717db38",
+      "width": 640,
+      "height": 400
+    }
+  ],
+  "visual_review": {
+    "status": "pass_for_preview_demo",
+    "images_opened": [
+      "studio-preview.png",
+      "studio-frame-25.png"
+    ],
+    "observations": [
+      "主体、轨道环和底座完整入镜，轮廓可读。",
+      "青绿色、黄铜色和瓷白材质可辨，背景与主体可区分。",
+      "两颗轨道球在帧 1 与帧 25 交换位置。",
+      "64 采样、关闭降噪，仍有可见颗粒。"
+    ],
+    "limitations": [
+      "只审查两张主机位预览。",
+      "未验证全部动画帧、GPU、MCP 或用户设备。",
+      "此次验收为链路演示，不等同最终成片质量。"
+    ]
+  },
+  "not_tested": [
+    "User device",
+    "MCP/GUI connection",
+    "Windows/macOS",
+    "GPU/Eevee/Workbench rendering",
+    "Full animation playback",
+    "Remote GitHub Actions"
+  ]
+}
